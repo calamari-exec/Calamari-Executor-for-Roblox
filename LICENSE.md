@@ -8,7 +8,7 @@ Calamari Executor is commonly discussed in the context of Roblox scripting utili
 
 Before using any third-party executor, it is important to verify its authenticity, understand its requirements, and check whether its use complies with Roblox's terms and community guidelines.
 
-## 📥 Calamari Executor – Official Project Links
+## 📥 Calamari Executor – Official Project Link
 
 Use the following GitHub-style buttons to access the project and its verified release information.
 
